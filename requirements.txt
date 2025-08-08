@@ -1,0 +1,6 @@
+azure-devops==7.1.0b3
+openai==1.55.3
+python-dotenv==1.0.0
+requests==2.31.0
+pandas==2.1.0
+jsonschema==4.19.0 
