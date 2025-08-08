@@ -26,7 +26,7 @@ A comprehensive Python script that automates the process of generating test case
 
 1. Clone this repository:
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/robleekjr/azure-devops-test-case-generator.git
 cd azure-devops-test-case-generator
 ```
 
