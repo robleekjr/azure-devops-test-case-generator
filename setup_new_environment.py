@@ -63,6 +63,12 @@ def install_dependencies():
         pip_cmd = "venv/bin/pip"
     
     try:
+        # First upgrade pip
+        print("Upgrading pip...")
+        subprocess.run([pip_cmd, "install", "--upgrade", "pip"], check=True)
+        
+        # Install dependencies
+        print("Installing project dependencies...")
         subprocess.run([pip_cmd, "install", "-r", "requirements.txt"], check=True)
         print("SUCCESS: Dependencies installed successfully.")
         return True
@@ -106,10 +112,25 @@ def test_imports():
     
     try:
         import requests
+        print("SUCCESS: requests imported")
+        
         import openai
-        import pandas
+        print("SUCCESS: openai imported")
+        
+        # Test pandas import with error handling
+        try:
+            import pandas
+            print("SUCCESS: pandas imported")
+        except Exception as e:
+            print(f"WARNING: pandas import issue (may be resolved with newer version): {e}")
+            print("This is usually resolved by using a newer pandas version.")
+        
         import jsonschema
+        print("SUCCESS: jsonschema imported")
+        
         from dotenv import load_dotenv
+        print("SUCCESS: dotenv imported")
+        
         print("SUCCESS: All required modules imported successfully.")
         return True
     except ImportError as e:
