@@ -1,0 +1,31 @@
+{
+  "Terran": {
+    "opener": [
+      { "time": 0, "name": "SCV", "supply": 12 },
+      { "time": 17, "name": "SupplyDepot", "supply": 13 },
+      { "time": 40, "name": "Barracks", "supply": 14 },
+      { "time": 100, "name": "Refinery", "supply": 16 },
+      { "time": 120, "name": "CommandCenter", "supply": 19 }
+    ],
+    "name": "Reaper Expand"
+  },
+  "Zerg": {
+    "opener": [
+      { "time": 0, "name": "Drone", "supply": 12 },
+      { "time": 60, "name": "SpawningPool", "supply": 14 },
+      { "time": 90, "name": "Hatchery", "supply": 16 },
+      { "time": 120, "name": "Extractor", "supply": 18 }
+    ],
+    "name": "16 Hatch"
+  },
+  "Protoss": {
+    "opener": [
+      { "time": 0, "name": "Probe", "supply": 12 },
+      { "time": 17, "name": "Pylon", "supply": 13 },
+      { "time": 40, "name": "Gateway", "supply": 14 },
+      { "time": 100, "name": "Assimilator", "supply": 16 },
+      { "time": 120, "name": "Nexus", "supply": 19 }
+    ],
+    "name": "Stalker Expand"
+  }
+}

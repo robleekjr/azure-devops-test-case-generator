@@ -1,0 +1,43 @@
+{
+  "expansion_timings": {
+    "Terran": {
+      "natural": 120,
+      "third": 330,
+      "fourth": 480
+    },
+    "Zerg": {
+      "natural": 90,
+      "third": 300,
+      "fourth": 450
+    },
+    "Protoss": {
+      "natural": 120,
+      "third": 330,
+      "fourth": 480
+    }
+  },
+  "matchup_adjustments": {
+    "TvZ": { "third": 15 },
+    "TvP": { "third": 0 },
+    "TvT": { "third": 30 },
+    "ZvT": { "third": 0 },
+    "ZvP": { "third": 15 },
+    "ZvZ": { "third": 30 },
+    "PvT": { "third": 0 },
+    "PvZ": { "third": -15 },
+    "PvP": { "third": 15 }
+  },
+  "banking_thresholds": {
+    "minerals_warning": 500,
+    "minerals_critical": 800,
+    "duration_seconds": 20
+  },
+  "apm_thresholds": {
+    "low_apm": 60,
+    "midgame_drop_percent": 40
+  },
+  "supply_block": {
+    "min_duration_seconds": 3,
+    "max_acceptable_per_game": 2
+  }
+}
